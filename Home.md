@@ -24,7 +24,21 @@ run command `node` on terminal , u can use it as command console
 * http is first class citizen
 
 
+creating a simple basic hello world server
+
+>create a file called app.js
+
+In that write the below code:
 
 
 
+var http = require('http'); //http is the node js library
+
+
+    http.createServer(function(request,response){
+    repsonse.writeHead({
+        'Content-Type':'text/plain'
+    });
+    response.end('hello world');
+    }).listen(3000);
 

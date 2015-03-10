@@ -14,4 +14,17 @@ Welcome to the nodejsApp wiki!
 * a new programming language
 
 
+##Features of node
+
+run command `node` on terminal , u can use it as command console
+
+##standard librairies
+* async by default
+* low level
+* http is first class citizen
+
+
+
+
+
 
